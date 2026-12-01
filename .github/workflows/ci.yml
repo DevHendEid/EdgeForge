@@ -16,5 +16,5 @@ jobs:
         run: mypy src/edgeforge || true
       - name: Tests with coverage
         run: pytest --cov=edgeforge --cov-report=xml
-      - uses: codecov/codecov-action@v5
+      - uses: codecov/codecov-action@v7
         with: { files: ./coverage.xml, fail_ci_if_error: false }
